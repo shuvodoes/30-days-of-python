@@ -52,7 +52,7 @@ if age >= 18:
 
 # indentation is important in python
 # if marks >= 40:
-# print("Pass")    -> IndentationError
+# print("Pass")     -> IndentationError
 
 
 # one line if-else
