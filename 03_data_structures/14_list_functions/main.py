@@ -1,6 +1,5 @@
 """Lesson 14: List Functions and Methods."""
 
-
 def main():
     nums = [40, 10, 30, 20]
 
